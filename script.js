@@ -42,7 +42,14 @@ const WHATSAPP_NUMBER = "523151136888";
     aula: 'Hola Teacher Ben, te cuento lo que necesito para aprender inglés.',
     faq: 'Hola Teacher Ben, tengo una duda sobre las clases.',
     cierre: 'Hola Teacher Ben, estoy listo para empezar con mis clases de inglés.',
-    float: 'Hola Teacher Ben, quiero información de las clases de inglés.'
+    float: 'Hola Teacher Ben, quiero información de las clases de inglés.',
+    cambridge: 'Hola Teacher Ben, quiero información sobre la preparación para los exámenes Cambridge.',
+    extranjeros: 'Hola Teacher Ben, quiero información sobre las prácticas con extranjeros.',
+    spanish: "Hi Teacher Ben! I'd like information about your Spanish classes.",
+    suc_melaque: 'Hola Teacher Ben, quiero información de la sucursal de Melaque.',
+    suc_barra: 'Hola Teacher Ben, quiero información de la sucursal de Barra de Navidad.',
+    suc_jaluco: 'Hola Teacher Ben, quiero información de la sucursal de Jaluco.',
+    suc_cihuatlan: 'Hola Teacher Ben, quiero información de la sucursal de Cihuatlán.'
   };
   safe(function setupWA() {
     if (!hasWA) {
@@ -385,7 +392,7 @@ const WHATSAPP_NUMBER = "523151136888";
   /* ===================================================================
      TARJETAS «CAMINO»: sellos, ruta y avión
      =================================================================== */
-  const camino = $('#camino'), rail = $('#rail'), railWrap = $('#railWrap');
+  const camino = $('#ruta'), rail = $('#rail'), railWrap = $('#railWrap');
   const routePath = $('#routePath'), plane = $('#plane');
   const stamps = $$('.st');
   let routeLen = 0;
@@ -473,7 +480,7 @@ const WHATSAPP_NUMBER = "523151136888";
       else p = clamp((vh - r.top) / (vh + r.height));
       el.style.setProperty('--p', p.toFixed(4));
 
-      if (el.id === 'camino') updateRoute(p);
+      if (el.id === 'ruta') updateRoute(p);
       else if (el.id === 'teacher-ben' && pinned) {
         el.style.setProperty('--p1', clamp(p / .5).toFixed(4));
         el.style.setProperty('--p2', clamp((p - .5) / .5).toFixed(4));
