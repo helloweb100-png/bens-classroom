@@ -635,6 +635,20 @@ details[open] summary i::before, details[open] summary i::after { background: #f
    SECCIONES AGREGADAS A PETICIÓN DEL CLIENTE
    Teacher Ben (frase) · Cambridge · Prácticas con extranjeros · Spanish Classes · Sucursales
    ===================================================================== */
+/* —— Menú con los 10 enlaces del índice ——
+   Móvil: el menú se puede desplazar si no cabe (pantallas bajas) y sigue centrado cuando sí cabe.
+   Escritorio: el menú en línea aparece desde 1280 px; antes se usa el menú hamburguesa. */
+.menu { justify-content: flex-start; overflow-y: auto; overscroll-behavior: contain; gap: 24px; }
+.menu > nav { margin-top: auto; }
+.menu > .btn { margin-bottom: auto; flex: none; }
+.menu nav { gap: 4px; }
+.menu nav a { font-size: clamp(1.55rem, 7vw, 2.2rem); }
+.nav a { white-space: nowrap; }
+@media (min-width: 1280px) {
+  .nav { display: flex; gap: 20px; font-size: .9rem; }
+  .burger { display: none; }
+}
+
 .tb-offer { font-weight: 700; color: #7fd0f3; }
 /* Con la frase nueva, el panel de vidrio necesita un poco menos de aire en escritorios bajos (≤ 760 px de alto) */
 @media (min-width: 1024px) and (max-height: 760px) {
@@ -768,8 +782,6 @@ details[open] summary i::before, details[open] summary i::after { background: #f
 @media (min-width: 1024px) {
   :root { --gut: 40px; }
   html { scroll-padding-top: 84px; }
-  .nav { display: flex; }
-  .burger { display: none; }
   .header-in { padding-block: 14px; }
   .hero { padding: 120px 0 96px; }
   .hero-grid { grid-template-columns: 7fr 5fr; gap: 64px; }
