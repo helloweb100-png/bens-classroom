@@ -97,15 +97,16 @@
       <img src="assets/logo.png" alt="Ben's Classroom" width="600" height="468">
     </a>
     <nav class="nav" aria-label="Principal">
-      <a href="#modalidades">Modalidades</a>
-      <a href="#en-linea">En línea</a>
       <a href="#ruta">Ruta</a>
-      <a href="#cambridge">Cambridge</a>
-      <a href="#teacher-ben">Teacher Ben</a>
+      <a href="#modalidades">Modalidades</a>
+      <a href="#sucursales">Escuelas</a>
+      <a href="#en-linea">En línea</a>
+      <a href="#particulares">Particulares</a>
       <a href="#galeria">Galería</a>
       <a href="#extranjeros">Extranjeros</a>
       <a href="#spanish-classes" lang="en">Spanish Classes</a>
-      <a href="#sucursales">Escuelas</a>
+      <a href="#cambridge">Cambridge</a>
+      <a href="#teacher-ben">Teacher Ben</a>
       <a href="#contacto">Contacto</a>
     </nav>
     <div class="header-cta">
@@ -117,18 +118,19 @@
 
 <div class="menu" id="menu" aria-hidden="true">
   <nav aria-label="Menú móvil">
-    <a href="#modalidades" style="--i:0">Modalidades</a>
-    <a href="#en-linea" style="--i:1">Clases en línea</a>
-    <a href="#ruta" style="--i:2">Ruta</a>
-    <a href="#cambridge" style="--i:3">Cambridge</a>
-    <a href="#teacher-ben" style="--i:4">Teacher Ben</a>
+    <a href="#ruta" style="--i:0">Ruta de aprendizaje</a>
+    <a href="#modalidades" style="--i:1">Modalidades</a>
+    <a href="#sucursales" style="--i:2">Escuelas</a>
+    <a href="#en-linea" style="--i:3">Clases en línea</a>
+    <a href="#particulares" style="--i:4">Clases particulares</a>
     <a href="#galeria" style="--i:5">Galería</a>
-    <a href="#extranjeros" style="--i:6">Prácticas con extranjeros</a>
+    <a href="#extranjeros" style="--i:6">Visitas de extranjeros</a>
     <a href="#spanish-classes" lang="en" style="--i:7">Spanish Classes</a>
-    <a href="#sucursales" style="--i:8">Escuelas físicas</a>
-    <a href="#contacto" style="--i:9">Contacto</a>
+    <a href="#cambridge" style="--i:8">Cambridge</a>
+    <a href="#teacher-ben" style="--i:9">Teacher Ben</a>
+    <a href="#contacto" style="--i:10">Contacto</a>
   </nav>
-  <a class="btn btn-primary" data-wa="header" href="#contacto" style="--i:10"><span>Escríbeme por WhatsApp</span><svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <a class="btn btn-primary" data-wa="header" href="#contacto" style="--i:11"><span>Escríbeme por WhatsApp</span><svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 </div>
 
 <main id="contenido">
@@ -233,26 +235,19 @@
       </article>
 
       <!-- Particulares -->
-      <article class="mcard mc2" style="--i:1" aria-labelledby="t-mc2">
+      <article class="mcard mc2" id="particulares" style="--i:1" aria-labelledby="t-mc2">
         <div class="mc-text">
           <span class="big-num" aria-hidden="true">02</span>
-          <p class="eyebrow">Particulares · <span class="tag-jan">Arrancamos en enero</span></p>
+          <p class="eyebrow">Particulares</p>
           <h3 id="t-mc2">Tú y Teacher Ben. A tu ritmo.</h3>
           <p>Clases uno a uno enfocadas en lo que tú necesitas: perder el miedo a hablar, prepararte para viajar o trabajar, o reforzar lo que ves en la escuela. Y si lo prefieres, tu clase particular puede ser presencial, frente al mar.</p>
           <ul class="chips"><li>Ritmo propio</li><li>Objetivos claros</li><li>Atención directa</li><li>Frente al mar</li></ul>
           <a class="btn btn-primary" data-wa="particulares" href="#contacto"><span>Quiero clases solo para mí</span><svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
-        <div class="mc-vis vis-chat" aria-hidden="true">
-          <div class="chatwin">
-            <div class="chat-top"><span class="av">B</span><span><b>Teacher Ben</b><small>en línea</small></span></div>
-            <div class="chat-body">
-              <p class="cb in cm1">Hi! What do you want to practice today?</p>
-              <p class="cb out cm2">Quiero hablar sin pena</p>
-              <p class="cb in typing cm3"><i></i><i></i><i></i></p>
-              <p class="cb in cm4">Perfect! Let's start.</p>
-            </div>
-          </div>
-          <div class="wave" data-bars="24"></div>
+        <div class="mc-vis vis-photo">
+          <figure class="vp-frame grain"><img src="assets/img/particulares-mar.jpg" alt="Teacher Ben dando una clase particular de inglés frente al mar" loading="lazy" width="1200" height="800"></figure>
+          <p class="vp-bub vp-in" aria-hidden="true">Hi! What do you want to practice today?</p>
+          <p class="vp-bub vp-out" aria-hidden="true">Quiero hablar sin pena</p>
         </div>
       </article>
 
@@ -260,7 +255,7 @@
       <article class="mcard mc3" id="en-linea" style="--i:2" aria-labelledby="t-mc3">
         <div class="mc-text">
           <span class="big-num" aria-hidden="true">03</span>
-          <p class="eyebrow">En línea · <span class="tag-jan">Arrancamos en enero</span></p>
+          <p class="eyebrow">En línea</p>
           <h3 id="t-mc3">Tu salón viaja contigo</h3>
           <p>Aprende desde casa o desde donde estés, con la misma cercanía de Teacher Ben, sin traslados y con la práctica de conversación que necesitas.</p>
           <ul class="chips"><li>Desde donde estés</li><li>Cero traslados</li><li>Conversación real</li></ul>
@@ -413,7 +408,9 @@
   <div class="tb-bg" aria-hidden="true"><img src="assets/img/01-751071341-2080642799212578-1311191726754.jpg" alt="" loading="lazy" width="720" height="720"></div>
   <div class="tb-sticky">
     <div class="tb-frame">
-      <div class="tb-photo grain"><div class="tb-mask"><img src="assets/img/01-751071341-2080642799212578-1311191726754.jpg" alt="Teacher Ben, maestro de inglés, junto a sus alumnos" loading="lazy" width="720" height="720"></div></div>
+      <div class="tb-photo grain"><div class="tb-mask"><img src="assets/img/01-751071341-2080642799212578-1311191726754.jpg" alt="Teacher Ben, maestro de inglés, junto a sus alumnos" loading="lazy" width="720" height="720"></div>
+        <button class="tb-play" type="button" id="tbPlay" aria-haspopup="dialog" aria-controls="tbVideo"><span class="tb-play-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span><span>Ver mis diplomas y certificaciones</span></button>
+      </div>
       <div class="tb-glass">
         <p class="eyebrow" style="--k:0">Conoce a Teacher Ben</p>
         <h2 id="t-tb" style="--k:1">Un maestro que te habla de <span class="script">tú.</span></h2>
@@ -445,6 +442,12 @@
       <figure class="g-item reveal-x g4" data-progress="view" style="--sp:-60;--tilt:2deg;--d:0"><div class="rot"><div class="mask"><div class="tile grain"><img src="assets/img/03-482960834-1692210438055818-4477686195256.jpg" alt="Salón de clases con materiales en las paredes" style="--c:0;--r:1" loading="lazy" width="960" height="624"></div></div></div></figure>
       <figure class="g-item reveal-x g5" data-progress="view" style="--sp:50;--tilt:-2deg;--d:1"><div class="rot"><div class="mask"><div class="tile grain"><img src="assets/img/03-482960834-1692210438055818-4477686195256.jpg" alt="Niños sentados en bancos durante la clase" style="--c:1;--r:1" loading="lazy" width="960" height="624"></div></div></div></figure>
       <figure class="g-item reveal-x g6" data-progress="view" style="--sp:-30;--tilt:1.5deg;--d:2"><div class="rot"><div class="mask"><div class="tile grain"><img src="assets/img/03-482960834-1692210438055818-4477686195256.jpg" alt="Maestra y alumnos en el salón" style="--c:2;--r:1" loading="lazy" width="960" height="624"></div></div></div></figure>
+      <figure class="g-item reveal-x g7" data-progress="view" style="--sp:40;--tilt:2deg;--d:0"><div class="rot"><div class="mask"><div class="tile photo grain"><img src="assets/img/galeria-1.jpg" alt="Teacher Ben y sus alumnos sonriendo juntos para una foto" loading="lazy" width="900" height="1200"></div></div></div></figure>
+      <figure class="g-item reveal-x g8" data-progress="view" style="--sp:-50;--tilt:-2deg;--d:1"><div class="rot"><div class="mask"><div class="tile photo grain"><img src="assets/img/galeria-2.jpg" alt="Alumnos en el salón con Teacher Ben levantando el pulgar" loading="lazy" width="900" height="1200"></div></div></div></figure>
+      <figure class="g-item reveal-x g9" data-progress="view" style="--sp:70;--tilt:1.5deg;--d:2"><div class="rot"><div class="mask"><div class="tile photo grain"><img src="assets/img/galeria-3.jpg" alt="Alumnos sonrientes en clase con Teacher Ben saludando al fondo" loading="lazy" width="900" height="1200"></div></div></div></figure>
+      <figure class="g-item reveal-x g10" data-progress="view" style="--sp:-40;--tilt:-1.5deg;--d:0"><div class="rot"><div class="mask"><div class="tile photo grain"><img src="assets/img/galeria-4.jpg" alt="Teacher Ben sentado con sus alumnos en la entrada de la escuela" loading="lazy" width="828" height="828"></div></div></div></figure>
+      <figure class="g-item reveal-x g11" data-progress="view" style="--sp:60;--tilt:2deg;--d:1"><div class="rot"><div class="mask"><div class="tile photo grain"><img src="assets/img/galeria-5.jpg" alt="Alumnos y Teacher Ben trabajando en una mesa del salón" loading="lazy" width="828" height="828"></div></div></div></figure>
+      <figure class="g-item reveal-x g12" data-progress="view" style="--sp:-30;--tilt:-2deg;--d:2"><div class="rot"><div class="mask"><div class="tile photo grain"><img src="assets/img/galeria-6.jpg" alt="Niños trabajando en las mesas del salón de clases" loading="lazy" width="720" height="960"></div></div></div></figure>
       <svg class="gal-seal gs1" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#FBF7F0" stroke="#B40000" stroke-width="1.5"/><path id="gsA" d="M50 50 m-36 0 a36 36 0 1 1 72 0 a36 36 0 1 1 -72 0" fill="none"/><text font-family="DM Mono, monospace" font-size="8" fill="#B40000" letter-spacing="1"><textPath href="#gsA" textLength="222" lengthAdjust="spacing">ENGLISH · BEN'S · ENGLISH · BEN'S ·</textPath></text><text x="50" y="57" text-anchor="middle" font-family="Allura, cursive" font-size="22" fill="#0B2B5E">hi!</text></svg>
       <svg class="gal-seal gs2" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#0B2B5E"/><path id="gsB" d="M50 50 m-36 0 a36 36 0 1 1 72 0 a36 36 0 1 1 -72 0" fill="none"/><text font-family="DM Mono, monospace" font-size="8" fill="#FBF7F0" letter-spacing="1"><textPath href="#gsB" textLength="222" lengthAdjust="spacing">ENGLISH · BEN'S · ENGLISH · BEN'S ·</textPath></text><text x="50" y="57" text-anchor="middle" font-family="Allura, cursive" font-size="22" fill="#0F96D4">yes!</text></svg>
     </div>
@@ -477,6 +480,16 @@
       </div>
     </div>
   </div>
+  <div class="wrap">
+    <ul class="photo-strip ps-5" aria-label="Fotos de visitas de extranjeros a nuestros grupos">
+      <li class="reveal" style="--d:0"><img src="assets/img/extranjeros-1.jpg" alt="Visitante extranjera practicando inglés con alumnos en el salón" loading="lazy" width="800" height="1067"></li>
+      <li class="reveal" style="--d:1"><img src="assets/img/extranjeros-2.jpg" alt="Extranjeros conversando con alumnos alrededor de una mesa" loading="lazy" width="800" height="1067"></li>
+      <li class="reveal" style="--d:2"><img src="assets/img/extranjeros-3.jpg" alt="Visitante extranjero conversando en inglés con un alumno" loading="lazy" width="800" height="1067"></li>
+      <li class="reveal" style="--d:3"><img src="assets/img/extranjeros-4.jpg" alt="Alumnos y visitantes extranjeros practicando conversación en el salón" loading="lazy" width="800" height="1067"></li>
+      <li class="reveal" style="--d:4"><img src="assets/img/extranjeros-5.jpg" alt="Visitante extranjero practicando inglés con alumnas" loading="lazy" width="800" height="1067"></li>
+    </ul>
+    <p class="strip-note reveal">Visitas de extranjeros a nuestros grupos.</p>
+  </div>
 </section>
 
 <!-- ============ 7c · SPANISH CLASSES (contenido en inglés) ============ -->
@@ -498,6 +511,17 @@
       </ul>
     </div>
   </div>
+  <div class="wrap">
+    <ul class="photo-strip ps-6" aria-label="Photos of Teacher Ben's Spanish classes">
+      <li class="reveal" style="--d:0"><img src="assets/img/spanish-1.jpg" alt="Teacher Ben with a group of Spanish students at the school entrance" loading="lazy" width="1000" height="750"></li>
+      <li class="reveal" style="--d:1"><img src="assets/img/spanish-2.jpg" alt="Spanish class group photo with Teacher Ben in the classroom" loading="lazy" width="1000" height="740"></li>
+      <li class="reveal" style="--d:2"><img src="assets/img/spanish-3.jpg" alt="Students smiling around the table during a Spanish class" loading="lazy" width="1000" height="750"></li>
+      <li class="reveal" style="--d:3"><img src="assets/img/spanish-4.jpg" alt="Students writing during a Spanish lesson" loading="lazy" width="1000" height="750"></li>
+      <li class="reveal" style="--d:4"><img src="assets/img/spanish-5.jpg" alt="Students practicing Spanish phrases at the table" loading="lazy" width="1000" height="750"></li>
+      <li class="reveal" style="--d:5"><img src="assets/img/spanish-6.jpg" alt="Students reading their papers aloud during a Spanish class activity" loading="lazy" width="1000" height="651"></li>
+    </ul>
+    <p class="strip-note reveal">Spanish classes with Teacher Ben.</p>
+  </div>
 </section>
 
 <!-- ============ 8 · AULA ============ -->
@@ -505,7 +529,6 @@
   <div class="aula-dots" aria-hidden="true"></div>
   <div class="wrap aula-grid">
     <div class="aula-copy">
-      <p class="eyebrow light reveal">Proyecto · Enero</p>
       <h2 id="t-aula" class="reveal" style="--d:1">El salón del futuro ya se está armando.</h2>
       <p class="lead reveal" style="--d:2">Estoy imaginando aulas donde cada alumno tenga su mesa, su tablet y práctica de listening, sin perder la cercanía de siempre.</p>
       <div class="reveal" style="--d:3"><a class="btn btn-light" data-wa="aula" href="#contacto"><span>Cuéntame qué necesitas</span><svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
@@ -583,10 +606,10 @@
       <p class="lead">Clases presenciales cerca de ti, en cuatro comunidades.</p>
     </header>
     <ul class="suc-grid">
-      <li class="suc-card reveal" style="--d:0"><span class="suc-num" aria-hidden="true">01</span><svg class="suc-pin" aria-hidden="true"><use href="#i-pin"/></svg><h3>Melaque</h3><a class="suc-link" data-wa="suc_melaque" href="#contacto">Pregunta cómo llegar<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li class="suc-card reveal" style="--d:1"><span class="suc-num" aria-hidden="true">02</span><svg class="suc-pin" aria-hidden="true"><use href="#i-pin"/></svg><h3>Barra de Navidad</h3><a class="suc-link" data-wa="suc_barra" href="#contacto">Pregunta cómo llegar<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li class="suc-card reveal" style="--d:2"><span class="suc-num" aria-hidden="true">03</span><svg class="suc-pin" aria-hidden="true"><use href="#i-pin"/></svg><h3>Jaluco</h3><a class="suc-link" data-wa="suc_jaluco" href="#contacto">Pregunta cómo llegar<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
-      <li class="suc-card reveal" style="--d:3"><span class="suc-num" aria-hidden="true">04</span><svg class="suc-pin" aria-hidden="true"><use href="#i-pin"/></svg><h3>Cihuatlán</h3><a class="suc-link" data-wa="suc_cihuatlan" href="#contacto">Pregunta cómo llegar<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      <li class="suc-card reveal" style="--d:0"><figure class="suc-photo"><img src="assets/img/escuela-melaque.jpg" alt="Fachada de la escuela Ben's Classroom en Melaque" loading="lazy" width="720" height="960"></figure><div class="suc-body"><span class="suc-num" aria-hidden="true">01</span><svg class="suc-pin" aria-hidden="true"><use href="#i-pin"/></svg><h3>Melaque</h3><p class="suc-addr">Álvaro Obregón 30, Villa Obregón</p><a class="suc-link" data-wa="suc_melaque" href="#contacto">Pregunta cómo llegar<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></li>
+      <li class="suc-card reveal" style="--d:1"><figure class="suc-photo"><img src="assets/img/escuela-barra-de-navidad.jpg" alt="Fachada de la escuela Ben's Classroom en Barra de Navidad" loading="lazy" width="720" height="960"></figure><div class="suc-body"><span class="suc-num" aria-hidden="true">02</span><svg class="suc-pin" aria-hidden="true"><use href="#i-pin"/></svg><h3>Barra de Navidad</h3><p class="suc-addr">Calle Océano Índico 45</p><a class="suc-link" data-wa="suc_barra" href="#contacto">Pregunta cómo llegar<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></li>
+      <li class="suc-card reveal" style="--d:2"><figure class="suc-photo"><img src="assets/img/escuela-jaluco.jpg" alt="Fachada de la escuela Ben's Classroom en Jaluco" loading="lazy" width="720" height="960"></figure><div class="suc-body"><span class="suc-num" aria-hidden="true">03</span><svg class="suc-pin" aria-hidden="true"><use href="#i-pin"/></svg><h3>Jaluco</h3><p class="suc-addr">16 de Septiembre 17, Centro</p><a class="suc-link" data-wa="suc_jaluco" href="#contacto">Pregunta cómo llegar<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></li>
+      <li class="suc-card reveal" style="--d:3"><figure class="suc-photo"><img src="assets/img/escuela-cihuatlan.jpg" alt="Fachada de la escuela Ben's Classroom en Cihuatlán" loading="lazy" width="720" height="960"></figure><div class="suc-body"><span class="suc-num" aria-hidden="true">04</span><svg class="suc-pin" aria-hidden="true"><use href="#i-pin"/></svg><h3>Cihuatlán</h3><p class="suc-addr">Aquiles Serdán 117</p><a class="suc-link" data-wa="suc_cihuatlan" href="#contacto">Pregunta cómo llegar<svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></li>
     </ul>
   </div>
 </section>
@@ -663,7 +686,7 @@
       <details name="faq" open><summary>¿Puedo empezar si nunca he estudiado inglés?<i aria-hidden="true"></i></summary><div class="ans"><p>Sí. Hay grupos de inglés básico para jóvenes y adultos, y grupos para niños desde 4 años.</p></div></details>
       <details name="faq"><summary>¿Dónde son las clases presenciales?<i aria-hidden="true"></i></summary><div class="ans"><p>En Barra de Navidad, Melaque, Jaluco y Cihuatlán. Escríbeme y te digo cuál te queda mejor.</p></div></details>
       <details name="faq"><summary>¿Cuáles son los horarios?<i aria-hidden="true"></i></summary><div class="ans"><p>Cambian según la comunidad y el grupo. Te los comparto actualizados por WhatsApp.</p></div></details>
-      <details name="faq"><summary>¿Cómo funcionan las clases en línea?<i aria-hidden="true"></i></summary><div class="ans"><p>Te confirmo plataforma y horario por WhatsApp para que empieces sin complicaciones. Arrancamos en enero.</p></div></details>
+      <details name="faq"><summary>¿Cómo funcionan las clases en línea?<i aria-hidden="true"></i></summary><div class="ans"><p>Te confirmo plataforma y horario por WhatsApp para que empieces sin complicaciones.</p></div></details>
       <details name="faq"><summary>¿Las clases particulares se adaptan a mi nivel?<i aria-hidden="true"></i></summary><div class="ans"><p>Sí: tú pones el objetivo y el ritmo, y trabajamos a tu medida.</p></div></details>
       <details name="faq"><summary>¿Cuánto cuestan?<i aria-hidden="true"></i></summary><div class="ans"><p>Te comparto costos por WhatsApp según la modalidad que elijas.</p></div></details>
       <div class="faq-cta"><a class="btn btn-primary" data-wa="faq" href="#contacto"><span>¿Tienes otra duda? Pregúntame</span><svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
@@ -703,6 +726,15 @@
   </div>
   <p class="copy">© <span id="year">2026</span> Ben's Classroom. Todos los derechos reservados.</p>
 </footer>
+
+<!-- Video de Teacher Ben (se descarga solo al abrirlo) -->
+<dialog class="vid-modal" id="tbVideo" aria-label="Recorrido por los diplomas y certificaciones de Teacher Ben">
+  <button class="vid-close" type="button" id="tbVideoClose" aria-label="Cerrar video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+  <video id="tbVideoEl" controls playsinline preload="none" poster="assets/video/teacher-ben-diplomas.jpg" width="464" height="832">
+    <source src="assets/video/teacher-ben-diplomas.mp4" type="video/mp4">
+  </video>
+  <p class="vid-cap">Diplomas y certificaciones de Teacher Ben</p>
+</dialog>
 
 <!-- Botón flotante de WhatsApp -->
 <div class="fab-wrap" id="fabWrap">

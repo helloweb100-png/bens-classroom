@@ -659,6 +659,22 @@ const WHATSAPP_NUMBER = "523151136888";
   }, 'fab');
 
   /* ===================================================================
+     VIDEO DE TEACHER BEN (ventana; el video se descarga solo al abrirla)
+     =================================================================== */
+  safe(function tbVideo() {
+    const btn = $('#tbPlay'), dlg = $('#tbVideo'), vid = $('#tbVideoEl'), close = $('#tbVideoClose');
+    if (!btn || !dlg || !vid) return;
+    if (typeof dlg.showModal !== 'function') { btn.hidden = true; return; }
+    btn.addEventListener('click', () => {
+      dlg.showModal();
+      const pr = vid.play(); if (pr && pr.catch) pr.catch(() => {});
+    });
+    if (close) close.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', () => { vid.pause(); btn.focus(); });
+  }, 'video');
+
+  /* ===================================================================
      PIE
      =================================================================== */
   const yr = $('#year'); if (yr) yr.textContent = new Date().getFullYear();
