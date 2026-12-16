@@ -662,17 +662,44 @@ const WHATSAPP_NUMBER = "523151136888";
      VIDEO DE TEACHER BEN (ventana; el video se descarga solo al abrirla)
      =================================================================== */
   safe(function tbVideo() {
-    const btn = $('#tbPlay'), dlg = $('#tbVideo'), vid = $('#tbVideoEl'), close = $('#tbVideoClose');
-    if (!btn || !dlg || !vid) return;
-    if (typeof dlg.showModal !== 'function') { btn.hidden = true; return; }
-    btn.addEventListener('click', () => {
+    const openers = $$('#tbPlay, [data-video-open]'), dlg = $('#tbVideo'), vid = $('#tbVideoEl'), close = $('#tbVideoClose');
+    if (!openers.length || !dlg || !vid) return;
+    let last = null;
+    openers.forEach(btn => btn.addEventListener('click', () => {
+      /* celulares viejos sin <dialog>: el video se abre en el reproductor del navegador */
+      if (typeof dlg.showModal !== 'function') { window.open('assets/video/teacher-ben-diplomas.mp4', '_blank', 'noopener'); return; }
+      last = btn;
       dlg.showModal();
       const pr = vid.play(); if (pr && pr.catch) pr.catch(() => {});
-    });
+    }));
     if (close) close.addEventListener('click', () => dlg.close());
     dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
-    dlg.addEventListener('close', () => { vid.pause(); btn.focus(); });
+    dlg.addEventListener('close', () => { vid.pause(); if (last) last.focus(); });
   }, 'video');
+
+  /* ===================================================================
+     ENLACES A LAS TARJETAS APILADAS (Particulares, En línea)
+     Una tarjeta «pegajosa» se mueve al apilarse, y el salto nativo caía en otra tarjeta
+     (desde abajo, «Clases particulares» llevaba a En línea). Se usa su posición natural.
+     =================================================================== */
+  safe(function stackLinks() {
+    const stack = $$('.mcard[id]');
+    if (!stack.length) return;
+    document.addEventListener('click', e => {
+      const a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      const card = stack.find(c => '#' + c.id === a.getAttribute('href'));
+      if (!card) return;
+      e.preventDefault();
+      const st = card.style, keep = [st.position, st.top, st.transform];
+      st.position = 'relative'; st.top = '0px'; st.transform = 'none';
+      const natural = card.getBoundingClientRect().top + scrollY;
+      st.position = keep[0]; st.top = keep[1]; st.transform = keep[2];
+      const pad = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
+      scrollTo({ top: Math.max(0, natural - pad - 12), behavior: reduced ? 'auto' : 'smooth' });
+      if (history.replaceState) history.replaceState(null, '', '#' + card.id);
+    });
+  }, 'stack-links');
 
   /* ===================================================================
      PIE

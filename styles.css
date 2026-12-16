@@ -788,6 +788,35 @@ details[open] summary i::before, details[open] summary i::after { background: #f
 .vid-cap { text-align: center; font-size: .9rem; color: #c8d3ea; margin-top: 12px; }
 .vid-close { position: absolute; top: -14px; right: -14px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--bg); color: var(--navy); display: grid; place-items: center; box-shadow: 0 10px 24px -8px rgba(0, 0, 0, .6); }
 .vid-close svg { width: 18px; height: 18px; }
+.vid-modal:not([open]) { display: none; }
+
+/* Logo de Cambridge (sección Cambridge) */
+.cam-logo { margin: 0; width: min(100%, 320px); border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 22px 44px -22px rgba(11, 43, 94, .55); }
+.cam-logo img { display: block; width: 100%; height: auto; }
+
+/* Video de diplomas: tarjeta visible justo después de Teacher Ben */
+.tb-vid { padding: 0 0 12px; background: var(--bg); position: relative; }
+html.pinned .tb-vid { padding-top: 64px; }
+.tb-vid-card { display: grid; gap: 22px; align-items: center; padding: 20px; border-radius: 32px; color: var(--bg); background: linear-gradient(160deg, #0B2B5E, #06142B); border: 1.5px solid #123a73; box-shadow: var(--shadow); }
+.tb-vid-thumb { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: #000; cursor: pointer; box-shadow: 0 24px 48px -24px rgba(0, 0, 0, .7); }
+.tb-vid-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; filter: brightness(.8); transition: transform .8s var(--ease), filter .4s; }
+.tb-vid-thumb:hover img { transform: scale(1.05); filter: brightness(.95); }
+.tb-vid-play { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: 72px; height: 72px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; box-shadow: 0 14px 34px -10px rgba(0, 0, 0, .7); }
+.tb-vid-play svg { width: 28px; height: 28px; margin-left: 4px; }
+.tb-vid-play::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--red); animation: ping 2.4s ease-out infinite; }
+.tb-vid-copy { display: grid; gap: 14px; justify-items: start; }
+.tb-vid-copy .eyebrow { margin: 0; }
+.tb-vid-copy h3 { color: var(--bg); font-size: clamp(1.6rem, 4.2vw, 2.4rem); }
+.tb-vid-copy p:not(.eyebrow) { color: #c8d3ea; max-width: 44ch; }
+.tb-vid-copy .btn svg { width: 18px; height: 18px; margin-left: 2px; }
+@media (min-width: 900px) { .tb-vid-card { grid-template-columns: 5fr 6fr; gap: 48px; padding: 28px 40px 28px 28px; } }
+
+/* Particulares en móvil: la tarjeta es más alta que la pantalla, así que no se apila (la siguiente la tapaba) */
+@media (max-width: 899px) {
+  .mc2 { position: relative; top: auto; transform: none; }
+  .mc2::after { display: none; }
+  .mc1 { opacity: clamp(0, calc((1 - var(--p, 0)) * 6), 1); }
+}
 
 @media (min-width: 900px) {
   .photo-strip { gap: 18px; }
@@ -809,7 +838,7 @@ details[open] summary i::before, details[open] summary i::after { background: #f
   .pinned .tb-play { left: 4%; bottom: 5%; translate: none; opacity: clamp(0, calc((var(--p1, 1) - .75) * 4), 1); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .vp-in, .vp-out, .tb-play-ico::after { animation: none; }
+  .vp-in, .vp-out, .tb-play-ico::after, .tb-vid-play::after { animation: none; }
 }
 
 /* =====================================================================
